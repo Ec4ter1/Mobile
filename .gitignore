@@ -1,0 +1,21 @@
+# Node modules în toate subfolderele
+**/node_modules/
+
+# npm/yarn logs
+npm-debug.log*
+yarn-debug.log*
+
+# Env files
+*.env
+.env.local
+.env.*.local
+
+# Databases / build
+*.db
+/dist
+/coverage
+
+# IDE / OS
+.DS_Store
+/.vscode/
+/.idea/
